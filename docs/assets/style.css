@@ -27,3 +27,19 @@
 @media(min-width:781px) and (max-width:960px){nav{gap:12px}nav a{font-size:14px}.brand{font-size:19px}.printlink{padding:10px 12px}}
 @media(max-width:410px){nav{gap:4px}nav a{font-size:12px}.brand{font-size:18px}.printlink{padding:9px 10px}}
 @media print{.ideas-entry{display:none}}
+
+/* Keep each full product photo available. Show model B in the truck frame. */
+.kit-photo{display:block;position:relative;overflow:hidden;flex:none;width:64px;aspect-ratio:1;background:white;border-radius:10px;margin-left:auto}
+.kit-photo img{position:absolute;width:100%;height:auto;top:0;left:0}
+.kit-truck img{width:315%;max-width:none;left:-214%;top:-167%;clip-path:inset(58% 0 17% 68%)}
+.build>a{flex:none;border:1px solid var(--line);border-radius:15px;background:white;padding:5px}
+.build .kit-photo{width:clamp(100px,11vw,142px)}
+.build strong{font-size:13px;color:var(--green);display:block;margin:5px 0}
+.build span[lang]{font-weight:600;color:var(--ink)}
+@media(max-width:570px){
+ .build{display:block}
+ .build>a{float:right;margin:0 0 6px 10px}
+ .build .kit-photo{width:86px}
+ .build p{clear:both;padding-top:5px}
+ .check .kit-photo{width:50px}
+}

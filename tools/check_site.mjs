@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 
 const root = 'docs/';
 const manifest = [
+  'assets/marble-genius.jpg', 'assets/lecpop.jpg',
   'Cutters/New-Year-6-cutters.png', 'Cutters/New-Year-6-cutters.3mf', 'Cutters/New-Year-6-cutters.stl',
   'ideas.html', 'assets/ideas.js', 'assets/ideas.css',
   'index.html', '.nojekyll', 'assets/style.css', 'assets/plan.js', 'assets/data.js',
@@ -22,6 +23,7 @@ for (const name of manifest) {
     assert.equal(file.subarray(0,5).toString(), '%PDF-', name);
     assert(file.subarray(-256).includes('%%EOF'), 'Truncated PDF: ' + name);
   }
+  if (name.endsWith('.jpg')) assert.equal(file.readUInt16BE(0), 0xffd8, name);
   if (name.endsWith('.png')) assert.equal(file.readUInt32BE(0), 0x89504e47, name);
   if (name.endsWith('.zip') || name.endsWith('.3mf')) assert.equal(file.readUInt32BE(0), 0x504b0304, name);
   if (name.endsWith('.stl')) assert.equal(file.length, 84 + 50 * file.readUInt32LE(80), name);
@@ -47,6 +49,11 @@ for (const tab of ['shop','pack','prep']) {
 assert.equal(ids.length, new Set(ids).size, 'Duplicate item ID across lists');
 assert.deepEqual(ids.slice().sort(), Object.keys(labels).sort(), 'Unused checklist text');
 assert(sections.shop[0].includes('2-0') && sections.pack[0].includes('1-1'), 'Family PJs belong in Whole trip');
+for (const kit of ['run','truck']) {
+  assert(sections.pack[3].includes('pack-' + kit), 'Kit missing from packing');
+  assert(sections.prep[3].includes('build-' + kit), 'Activity missing from To do');
+}
+assert(sections.pack[3].includes('pack-ramp'), 'Missing toddler alternative');
 const groups = JSON.parse(data.slice('const groups='.length, data.indexOf(',shapes=')));
 for (let i = 1; i <= 5; i++) {
   const id = '2-' + i;

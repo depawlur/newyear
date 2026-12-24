@@ -8,8 +8,8 @@ A three-day, two-night New Year trip with short activities for children aged abo
 
 ## Using the planner
 
-1. **Trip plan** switches between arrival and baking, the picture hunt and early countdown, and a matching-pajama breakfast. A late arrival works too. Refrigerate the dough overnight and cut the shapes after breakfast.
-2. **Checklists** has Shopping, Packing and To do tabs. Each tab has the same three expandable groups. Add custom items inside the relevant group. Buy matching pajamas once for the trip, then tick packing separately.
+1. **Trip plan** switches between arrival and baking, [building games](https://depawlur.github.io/newyear/#day2), the picture hunt and early countdown, and a matching-pajama breakfast. A late arrival works too. Refrigerate the dough overnight and cut the shapes after breakfast.
+2. **Checklists** has Shopping, Packing and To do tabs. Packing and To do also have a [Building games group](https://depawlur.github.io/newyear/#games-pack). Add custom items inside the relevant group. Buy matching pajamas once for the trip, then tick packing separately.
 3. **Cookie night** has the recipe, ingredient checks linked to Shopping, and a shortcut to the baking gear. Adults handle raw egg, flour, dough and hot trays.
 4. **Files** has previews, printable PDFs and three draggable cutter models. Use arrow keys with the 3D preview focused. Check the [printing notes](docs/Cutters/Read-me.txt) before using the models. These are digitally checked designs. The finished prints have not been certified for food contact.
 
@@ -18,6 +18,11 @@ A three-day, two-night New Year trip with short activities for children aged abo
 | Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, toiletries |
 | Cookie night | Butter, powdered sugar, egg, flour, vanilla and salt | Chef uniforms, parchment, mixer, recipe, rolling pin and cutters |
 | New Year’s celebration | Mandarins, art supplies, surprises | Letter and cards, coloring sheets, crayons, gift bag and game supplies |
+| Building games | Both kits are covered | Marble Genius Extreme, LECPOP 5-in-1, wide ramp, large soft ball and a toddler truck |
+
+Day 2 includes the marble run for everyone and the dump truck build. Adults keep both sets out of reach. Children direct the build and play with age-rated alternatives. Use the original marbles only in a fully enclosed demonstration away from the children. See the [CPSC guidance on small parts](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
+
+The public product pictures are stored locally for offline use. [Marble Genius Extreme](https://www.amazon.com/dp/B01HOF7FC4) uses `assets/marble-genius.jpg`. [LECPOP 5-in-1](https://www.amazon.com/dp/B09XMFFMGS) uses `assets/lecpop.jpg`. The frame in style.css shows the dump truck (model B) from the [five-model picture](https://m.media-amazon.com/images/I/812b87PdqaL._AC_SL1500_.jpg). Check framing when replacing either photo. Keep all account or tracking details out of links.
 
 ### Идеи для детей · optional activities
 
@@ -62,10 +67,10 @@ The owner wants routine website changes published as part of the task. Follow [A
 
 ### Editing checklist items without losing progress
 
-- In `plan.js`, `sections.shop`, `sections.pack` and `sections.prep` each contain arrays of stable IDs. Indices 0, 1 and 2 correspond to Whole trip, Cookie night and New Year’s celebration. Add the text to `taskText` and place its unique ID in the correct array. For example, a kitchen scale to bring belongs in `sections.pack[1]`. Check for an existing item first.
+- In `plan.js`, `sections.shop`, `sections.pack` and `sections.prep` each contain arrays of stable IDs. Indices 0 to 3 correspond to Whole trip, Cookie night, New Year’s celebration and Building games. Empty Shopping groups are hidden. Add the text to `taskText` and place its unique ID in the correct array. For example, a kitchen scale to bring belongs in `sections.pack[1]`. Check for an existing item first.
 - Move an existing ID when changing a category. Keep IDs stable when changing the wording. Never reassign a removed ID to an unrelated task. Custom items persist their numeric scope, so do not reorder the categories without a migration.
 - Buying pajamas uses `2-0` and packing them uses `1-1`. The pajama panel mirrors those two controls. The ingredient sidebar reads `groups[2][1]` items 1 through 5 in `data.js` and shares IDs `2-1` through `2-5` with the shopping list. Keep both label sources consistent. Adding a sixth ingredient requires updating the slice, tests and printable recipe too.
-- The initial public version contains 10 shopping entries, 25 packing entries and 4 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
+- The initial public version contains 10 shopping entries, 28 packing entries and 6 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
 - A static checklist change belongs in the repository. Adding a row through the website makes a personal entry on that browser only.
 
 ### Activities, printables and models
