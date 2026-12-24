@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 
 const root = 'docs/';
 const manifest = [
+  'Cutters/New-Year-6-cutters.png', 'Cutters/New-Year-6-cutters.3mf', 'Cutters/New-Year-6-cutters.stl',
   'ideas.html', 'assets/ideas.js', 'assets/ideas.css',
   'index.html', '.nojekyll', 'assets/style.css', 'assets/plan.js', 'assets/data.js',
   'assets/winter.svg', 'assets/pajamas.svg', 'New-Year-2027.pdf', 'Vanilla-cutouts.pdf',
@@ -22,7 +23,7 @@ for (const name of manifest) {
     assert(file.subarray(-256).includes('%%EOF'), 'Truncated PDF: ' + name);
   }
   if (name.endsWith('.png')) assert.equal(file.readUInt32BE(0), 0x89504e47, name);
-  if (name.endsWith('.zip')) assert.equal(file.readUInt32BE(0), 0x504b0304, name);
+  if (name.endsWith('.zip') || name.endsWith('.3mf')) assert.equal(file.readUInt32BE(0), 0x504b0304, name);
   if (name.endsWith('.stl')) assert.equal(file.length, 84 + 50 * file.readUInt32LE(80), name);
 }
 const html = await readFile(root + 'index.html', 'utf8');

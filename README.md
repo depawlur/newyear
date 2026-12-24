@@ -33,6 +33,8 @@ Edit the static chapters in `docs/ideas.html`, the responsive layout in `docs/as
 - [Наша новогодняя ёлка](https://depawlur.github.io/newyear/Coloring-tree.pdf) — one copy per child.
 - [Tree, star and mitten STL bundle](https://depawlur.github.io/newyear/New-Year-shapes.zip) — includes handling and printing notes.
 
+- [Six cutters in one 3MF](docs/Cutters/New-Year-6-cutters.3mf) · [Combined STL](docs/Cutters/New-Year-6-cutters.stl) · [Build plate preview](docs/Cutters/New-Year-6-cutters.png). The three individual shapes are repeated in two rows. These files contain geometry only. Select your actual machine and material in the slicer.
+
 ## Continuing from Codex on a phone
 
 Choose **depawlur/newyear**, start from the latest `main`, and describe the change. A useful first message is:
@@ -71,6 +73,8 @@ The owner wants routine website changes published as part of the task. Follow [A
 Edit `days` and `steps` in `plan.js` for the itinerary and baking method. Keep sessions short and offer a simple role for the youngest. The chef uniforms are already ordered and parchment is on hand. Both still need packing. Keep train toys out of the plan unless requested.
 
 The four plan pages cover itinerary, checklist, picture hunt and tree coloring, in that order. The separate recipe is a fifth preview. The site ships finished PDFs rather than a document generator. For a print change, edit or rebuild the affected PDF page, preserve Cyrillic fonts, interactive form widgets and source links, and refresh the matching PNG. Update the standalone hunt or coloring PDF when page 3 or 4 changes. Open the exported PDF, check the field positions, test a checkbox and keep the public copy blank. The preview gallery uses the `papers` array.
+
+The six-piece plate uses the individual STLs in millimeters at 100% scale. Translate the tree, star and mitten by X = 61, 151 and 240 mm respectively in both rows at Y = 201 and 99 mm on a 300 mm square bed, with no rotation and Z = 0. Regenerate both combined files and the illustrative preview after geometry changes. Keep connection details and device settings private.
 
 When changing a cutter, keep the STL, ZIP, notes, `shapes` and `mesh` in sync. Verify dimensions and mesh integrity. The original three openings measure 75 mm along the longest side. Keep the existing food-contact warning.
 
