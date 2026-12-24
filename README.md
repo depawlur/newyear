@@ -15,7 +15,7 @@ A three-day, two-night New Year trip with short activities for children aged abo
 
 | Scope | Shopping examples | Packing examples |
 | --- | --- | --- |
-| Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, play tent and star lights |
+| Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, kids’ teepee and star lights |
 | Cookie night | Butter, powdered sugar, egg, flour, vanilla and salt | Chef uniforms, parchment, mixer, recipe, rolling pin and cutters |
 | New Year’s celebration | Mandarins, art supplies, surprises | Letter and cards, coloring sheets, crayons, gift bag and game supplies |
 | Building games | Both kits are covered | Marble Genius Extreme, LECPOP 5-in-1, wide ramp, large soft ball and a toddler truck |
