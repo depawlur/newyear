@@ -1,0 +1,7 @@
+New Year shapes | Tree, star and mitten
+One STL per shape, in millimeters. The opening is 75 mm along its longest side.
+The files are oriented with the wide, flat hand grip on the build plate. The narrower rim points up. Print at 100% scale. The model is 16 mm high, with a 3 mm grip and a 0.88 mm working edge. Check wall continuity in your slicer. No supports should be needed.
+
+I checked the files for closed meshes and consistent triangle orientation. These designs have not been physically printed, tested or certified for food contact or as toys.
+A home print is not automatically suitable for food. Filament, printer components, contamination and how the surface can be cleaned all matter. Unless you can verify the finished article is appropriate for direct food contact, use commercial food-contact cutters for the dough. Use prints as adult-held paper tracing templates instead. Never put prints in an oven. Keep rough, sharp or damaged prints away from children.
+More information: https://blog.prusa3d.com/how-to-make-food-grade-3d-printed-models_40666/

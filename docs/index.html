@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Наш Новый год · 2027</title><link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header><div class="wrap bar">
+<a href="#plan" class="brand"><svg width="33" height="42" viewBox="0 0 36 46"><path d="M17 4 5 21H11L1 34H15V41H21V34H35L25 21H31Z" fill="#186257"/><path d="m26 1 2 5 5 2-5 2-2 6-2-6-5-2 5-2Z" fill="#e7a039"/><circle cx="14" cy="18" r="2.5" fill="white"/><circle cx="22" cy="27" r="2.5" fill="white"/></svg>New Year 2027</a>
+<nav><a href="#plan">Trip plan</a><a href="#lists">Checklists</a><a href="#cookies">Cookie night</a><a href="#files">Files</a></nav>
+<a class="btn printlink" href="New-Year-2027.pdf" target="_blank"><svg width="17" height="17" viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M6 8V3H18V8M6 18H2V8H22V18H18M6 14H18V22H6Z"/><path d="M17 11H20"/></svg>Print plan</a>
+</div></header>
+<main class="wrap">
+<section id="plan">
+<div class="hero"><div class="eyebrow">Family getaway &nbsp; / &nbsp; 2027</div><h1 lang="ru">Наш Новый год</h1><div>3 days &nbsp; · &nbsp; 2 nights &nbsp; · &nbsp; Little ones ages 1½–3</div></div>
+<div class="cols"><article><div class="row"><h2>Our itinerary</h2><div id="daytoggle" class="toggle"><button data-day="0">Day 1</button><button data-day="1">Day 2</button><button data-day="2">Day 3</button></div></div>
+<div id="agenda" aria-live="polite"></div>
+</article>
+<aside><div class="box"><div class="row"><h3>Before we go</h3><a href="#lists">View lists →</a></div><div id="progress"></div></div>
+<div class="pj"><img src="assets/pajamas.svg" alt=""><div><div class="eyebrow">Family photo</div><h3>Matching pajamas</h3><a href="#pajamas">Sizes &amp; order checklist →</a></div></div>
+</aside></div>
+</section>
+<section id="lists" hidden><div class="pagehead"><div class="eyebrow">Before we go</div><h1>Checklists</h1><p>Start with the whole trip, then check what each activity needs.</p></div>
+<div class="cols"><article>
+<div class="toggle" id="listtoggle"><button data-list="shop">Shopping</button><button data-list="pack">Packing</button><button data-list="prep">To do</button></div>
+<div id="items"></div>
+
+</article><aside>
+<div class="box" id="sizes"><img src="assets/pajamas.svg" alt="" width="100"><div class="eyebrow">Whole trip</div><h2>Matching pajamas</h2><p>Wear them for the countdown and the last morning’s breakfast photo.</p><label for="notes">Names, sizes &amp; order notes</label><textarea rows="5" id="notes" placeholder="One line per person or size"></textarea><div id="pjchecks"></div></div>
+<div class="box"><h3>Trip progress</h3><div id="progress2"></div></div></aside></div>
+</section>
+<section id="cookies" hidden><div class="pagehead"><div class="eyebrow">Новогоднее печенье</div><h1>Vanilla butter cutouts</h1><p>Chill for 2 hours or overnight &nbsp; · &nbsp; 350°F / 175°C &nbsp; · &nbsp; 12–14 minutes per tray</p></div>
+<div class="cols"><article><h2>Cookie night</h2><div id="method"></div>
+<p class="notice">Let the kids help with butter and sugar. Adults handle flour, egg, raw dough and hot trays. Help older kids press a clean cutter rim. Wash hands and tools after cutting. Offer the little ones familiar soft snacks.</p><p class="fine">Adapted from <a href="https://www.kingarthurbaking.com/recipes/holiday-butter-cookies-recipe" target="_blank" rel="noopener">King Arthur Baking</a> · <a href="https://www.cdc.gov/food-safety/foods/no-raw-dough.html" target="_blank" rel="noopener">CDC raw dough guidance</a></p></article>
+<aside><div class="box"><h3>Ingredients for one batch</h3><p>About 60 small cookies. Larger cutters make fewer.</p><div id="ingredients"></div><p class="fine">Checks update Shopping under Cookie night. Contains milk, wheat and egg.</p><a class="btn" href="Vanilla-cutouts.pdf" target="_blank">Print recipe ↗</a><p><a href="#baking-pack">See what to pack for baking →</a></p></div><div class="box"><h3>Cookie cutter designs</h3><div class="mini"></div><a href="#cutters">Explore all three shapes →</a></div></aside></div></section>
+<section id="files" hidden><div class="pagehead"><div class="eyebrow">Print &amp; play</div><h1>Family files</h1><p>Choose a preview to look inside. Open the PDF to print a fresh copy.</p></div>
+<div id="gallery"></div><div id="cutters"><div class="row"><h2>Cookie cutters</h2><a class="btn" href="New-Year-shapes.zip" download>Download all · ZIP ↓</a></div><p>Each shape measures 75 mm across its longest opening. Select a shape to see the model.</p><div id="models"></div>
+<p class="notice">These designs have been checked digitally only. Use commercial food-safe cutters unless you've verified your finished print for direct food contact. An adult can use prints as paper tracing templates. <a href="Cutters/Read-me.txt" target="_blank">Printing notes ↗</a></p></div></section>
+<div id="status" role="status"></div>
+<footer><span lang="ru">С Новым годом!</span><span>Changes save in this browser only. PDF copies stay separate.</span></footer>
+</main>
+<dialog id="preview"><div class="row"><h3 id="caption"></h3><button class="close" aria-label="Close preview">×</button></div><div id="viewer"></div><div class="row" id="controls"></div></dialog>
+<script src="assets/data.js"></script><script src="assets/plan.js"></script></body></html>

@@ -1,0 +1,4 @@
+<svg viewBox="0 0 118 125" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="knit" width="34" height="29" patternUnits="userSpaceOnUse"><path d="M0 0H34V29H0Z" fill="#b44032"/><path d="M0 4H34M0 24H34" stroke="#fbd4ad" stroke-width="2"/><path d="m15 7-5 8h3l-5 5h14l-5-5h3Z" fill="#fff8df"/><circle cx="30" cy="14" r="2" fill="#fff8df"/></pattern></defs>
+<g transform="rotate(-10,60,60)"><path fill="#195b4b" d="M38 33H91L103 117H78L65 66 63 117H39Z"/><path d="M40 109H63M76 109H101" stroke="#fbe5bd" stroke-width="3"/></g>
+<g transform="rotate(9,51,43)"><path d="M34 10 18 16 2 61 16 67 27 40 26 82H79L76 39 88 65 102 59 84 15 66 10Z" stroke="#a33926" stroke-width="2" fill="url(#knit)"/><path d="M34 9Q51 36 67 9" fill="#f7e9db" stroke="#852a24" stroke-width="6"/><path d="M25 81H80M2 61 17 67M88 66 103 59" stroke="#862922" stroke-width="7"/></g></svg>

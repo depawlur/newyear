@@ -15,4 +15,4 @@ Use GitHub tools or background commands. On Windows prefer PowerShell. Ask befor
 - Use relative file paths under docs. Test at /newyear/ and at phone width. Keep the offline folder usable. No build step or secrets are needed.
 - Keep the PDF, printable pages, previews and on-screen text consistent when changing their content. Verify form fields. Keep original blank public copies.
 - Keep family data private. Never commit a real guest list, sizes, private notes, photos, contact information, rental address, booking details, tokens, personal paths or browser exports. Never turn private checklist data into public shared data without an explicit design decision.
-- Check the staged diff and run `python tools/check_site.py` from the repository root before publishing. Update README.md if the file layout, workflow or editing instructions change.
+- Check the staged diff and run `node tools/check_site.mjs` from the repository root before publishing. Update README.md if the file layout, workflow or editing instructions change.
