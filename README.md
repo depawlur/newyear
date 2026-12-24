@@ -15,7 +15,7 @@ A three-day, two-night New Year trip with short activities for children aged abo
 
 | Scope | Shopping examples | Packing examples |
 | --- | --- | --- |
-| Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, toiletries |
+| Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, play tent and star lights |
 | Cookie night | Butter, powdered sugar, egg, flour, vanilla and salt | Chef uniforms, parchment, mixer, recipe, rolling pin and cutters |
 | New Year’s celebration | Mandarins, art supplies, surprises | Letter and cards, coloring sheets, crayons, gift bag and game supplies |
 | Building games | Both kits are covered | Marble Genius Extreme, LECPOP 5-in-1, wide ramp, large soft ball and a toddler truck |
@@ -70,7 +70,7 @@ The owner wants routine website changes published as part of the task. Follow [A
 - In `plan.js`, `sections.shop`, `sections.pack` and `sections.prep` each contain arrays of stable IDs. Indices 0 to 3 correspond to Whole trip, Cookie night, New Year’s celebration and Building games. Empty Shopping groups are hidden. Add the text to `taskText` and place its unique ID in the correct array. For example, a kitchen scale to bring belongs in `sections.pack[1]`. Check for an existing item first.
 - Move an existing ID when changing a category. Keep IDs stable when changing the wording. Never reassign a removed ID to an unrelated task. Custom items persist their numeric scope, so do not reorder the categories without a migration.
 - Buying pajamas uses `2-0` and packing them uses `1-1`. The pajama panel mirrors those two controls. The ingredient sidebar reads `groups[2][1]` items 1 through 5 in `data.js` and shares IDs `2-1` through `2-5` with the shopping list. Keep both label sources consistent. Adding a sixth ingredient requires updating the slice, tests and printable recipe too.
-- The initial public version contains 10 shopping entries, 28 packing entries and 6 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
+- The initial public version contains 10 shopping entries, 30 packing entries and 6 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
 - A static checklist change belongs in the repository. Adding a row through the website makes a personal entry on that browser only.
 
 ### Activities, printables and models
