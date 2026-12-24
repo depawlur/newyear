@@ -4,6 +4,7 @@ import assert from 'node:assert/strict';
 
 const root = 'docs/';
 const manifest = [
+  'ideas.html', 'assets/ideas.js', 'assets/ideas.css',
   'index.html', '.nojekyll', 'assets/style.css', 'assets/plan.js', 'assets/data.js',
   'assets/winter.svg', 'assets/pajamas.svg', 'New-Year-2027.pdf', 'Vanilla-cutouts.pdf',
   'Coloring-tree.pdf', 'Picture-hunt.pdf', 'New-Year-shapes.zip', 'Cutters/Read-me.txt',
@@ -53,3 +54,15 @@ for (let i = 1; i <= 5; i++) {
 }
 assert(js.includes('novy-god-2027-v1'), 'Review storage compatibility');
 console.log('Verified ' + manifest.length + ' site files and ' + ids.length + ' checklist entries.');
+
+const ideas = await readFile(root + 'ideas.html', 'utf8');
+assert(html.includes('href="ideas.html"'), 'Missing link to the ideas guide');
+const anchors = Array.from(ideas.matchAll(/\sid="([^"]+)"/g), m => m[1]);
+assert.equal(new Set(anchors).size, anchors.length, 'Duplicate guide anchors');
+for (const [, link] of ideas.matchAll(/(?:href|src)="([^"]+)"/g)) {
+  if (link.startsWith('#')) assert(anchors.includes(link.slice(1)), 'Missing guide anchor ' + link);
+  else if (!link.startsWith('https://')) assert(listing.has(link.split('#')[0]), 'Missing file ' + link);
+}
+const numbers = Array.from(ideas.matchAll(/class="num">(\d+)\./g), m => Number(m[1]));
+assert(numbers.length >= 36 && numbers.every((v,i) => v === i+1), 'Activity numbering');
+assert.equal((ideas.match(/class="letter"/g) || []).length >= 4, true, 'Missing letters');

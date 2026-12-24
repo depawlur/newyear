@@ -1,6 +1,6 @@
 # Наш Новый год · New Year 2027
 
-[Open the planner](https://depawlur.github.io/newyear/) · [Shopping](https://depawlur.github.io/newyear/#shop) · [Packing](https://depawlur.github.io/newyear/#pack) · [Cookie night](https://depawlur.github.io/newyear/#cookies) · [Printables and models](https://depawlur.github.io/newyear/#files)
+[Open the planner](https://depawlur.github.io/newyear/) · [Идеи для детей](https://depawlur.github.io/newyear/ideas.html) · [Shopping](https://depawlur.github.io/newyear/#shop) · [Packing](https://depawlur.github.io/newyear/#pack) · [Cookie night](https://depawlur.github.io/newyear/#cookies) · [Printables and models](https://depawlur.github.io/newyear/#files)
 
 A three-day, two-night New Year trip with short activities for children aged about 18 months to three years. The adults plan in English. The children's letter, picture prompts and coloring sheet are in Russian. Use the countdown on December 31 even if the order of the nights changes.
 
@@ -18,6 +18,12 @@ A three-day, two-night New Year trip with short activities for children aged abo
 | Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, toiletries |
 | Cookie night | Butter, powdered sugar, egg, flour, vanilla and salt | Chef uniforms, parchment, mixer, recipe, rolling pin and cutters |
 | New Year’s celebration | Mandarins, art supplies, surprises | Letter and cards, coloring sheets, crayons, gift bag and game supplies |
+
+### Идеи для детей · optional activities
+
+[The Russian guide](https://depawlur.github.io/newyear/ideas.html) is separate from the itinerary. Families can browse nine chapters, read the letters aloud, pick activities and print the guide. An idea belongs on the trip plan only after the group chooses it. Stars in activity rows are personal bookmarks. The priority table is a suggested shortlist.
+
+Edit the static chapters in `docs/ideas.html`, the responsive layout in `docs/assets/ideas.css` and bookmark behavior in `docs/assets/ideas.js`. Keep row IDs stable when moving activities. Add a unique ID and `data-idea` to a new row, with its name inside `<th scope="row"><strong>…</strong></th>`. Favorites use `novy-god-2027-ideas-v1` on the visitor’s browser. They never write to the itinerary or the shopping lists. Keep the chapter links, priority links, and mobile layout in sync. The full text works without JavaScript.
 
 ### Direct downloads
 
