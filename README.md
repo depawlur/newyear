@@ -15,10 +15,11 @@ A three-day, two-night New Year trip with short activities for children aged abo
 
 | Scope | Shopping examples | Packing examples |
 | --- | --- | --- |
-| Whole trip | Matching family pajamas, familiar snacks | Pajamas, spare clothes, bedtime gear, kids’ teepee and star lights |
+| Whole trip | Matching family pajamas, familiar snacks | Pajamas, swimwear, kids’ teepee, star lights and optional VR headset |
 | Cookie night | Butter, powdered sugar, egg, flour, vanilla and salt | Chef uniforms, parchment, mixer, recipe, rolling pin and cutters |
-| New Year’s celebration | Mandarins, art supplies, surprises | Letter and cards, coloring sheets, crayons, gift bag and game supplies |
-| Building games | Both kits are covered | Marble Genius Extreme, LECPOP 5-in-1, wide ramp, large soft ball, toddler truck, blue Hot Wheels track with suction cups and Hot Wheels cars |
+| New Year’s celebration | Mandarins, art supplies, surprises | Adult and child elf pants, letter, cards, crayons, gift bag and games |
+| Building games | Both kits are covered | Marble Genius Extreme, two toy trucks, LECPOP dump truck kit, wide ramp, large soft ball, Hot Wheels track and cars |
+| Adults only | — | Adult drinks and candies stored separately in a locked container |
 
 Day 2 includes the marble run for everyone and the dump truck build. Adults keep both sets out of reach. Children direct the build and play with age-rated alternatives. Use the original marbles only in a fully enclosed demonstration away from the children. See the [CPSC guidance on small parts](https://www.cpsc.gov/FAQ/Small-Parts-and-Choking-Hazard-Labeling-FAQs).
 
@@ -67,10 +68,10 @@ The owner wants routine website changes published as part of the task. Follow [A
 
 ### Editing checklist items without losing progress
 
-- In `plan.js`, `sections.shop`, `sections.pack` and `sections.prep` each contain arrays of stable IDs. Indices 0 to 3 correspond to Whole trip, Cookie night, New Year’s celebration and Building games. Empty Shopping groups are hidden. Add the text to `taskText` and place its unique ID in the correct array. For example, a kitchen scale to bring belongs in `sections.pack[1]`. Check for an existing item first.
+- In `plan.js`, `sections.shop`, `sections.pack` and `sections.prep` each contain arrays of stable IDs. Indices 0 to 4 correspond to Whole trip, Cookie night, New Year’s celebration, Building games and Adults only. Empty groups are hidden. Add the text to `taskText` and place its unique ID in the correct array. For example, a kitchen scale to bring belongs in `sections.pack[1]`. Check for an existing item first.
 - Move an existing ID when changing a category. Keep IDs stable when changing the wording. Never reassign a removed ID to an unrelated task. Custom items persist their numeric scope, so do not reorder the categories without a migration.
 - Buying pajamas uses `2-0` and packing them uses `1-1`. The pajama panel mirrors those two controls. The ingredient sidebar reads `groups[2][1]` items 1 through 5 in `data.js` and shares IDs `2-1` through `2-5` with the shopping list. Keep both label sources consistent. Adding a sixth ingredient requires updating the slice, tests and printable recipe too.
-- The initial public version contains 10 shopping entries, 32 packing entries and 6 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
+- The initial public version contains 10 shopping entries, 40 packing entries and 6 to-do entries. Counts in the UI are derived from the data. Buying and packing are separate actions.
 - A static checklist change belongs in the repository. Adding a row through the website makes a personal entry on that browser only.
 
 ### Activities, printables and models
@@ -122,5 +123,7 @@ The app stores `checked`, `extra` and `notes` as JSON under `novy-god-2027-v1` i
 Never put children's identifying details, real sizes, private travel dates or location, booking details, secrets or filled forms into the public files. Treat synchronized group checklists as a separate feature requiring a privacy and access design.
 
 ## References
+
+Follow CDC guidance on [keeping children under five out of hot tubs](https://www.cdc.gov/healthy-swimming/safety/what-you-can-do-to-stay-healthy-in-hot-tubs.html) and [storing cannabis products away from children](https://www.cdc.gov/cannabis/health-effects/poisoning.html).
 
 The recipe adapts [King Arthur Baking’s Holiday Butter Cookies](https://www.kingarthurbaking.com/recipes/holiday-butter-cookies-recipe). See [CDC raw flour guidance](https://www.cdc.gov/food-safety/foods/no-raw-dough.html), [CDC choking hazards](https://www.cdc.gov/infant-toddler-nutrition/foods-and-drinks/choking-hazards.html), [Prusa’s food-contact notes](https://blog.prusa3d.com/how-to-make-food-grade-3d-printed-models_40666/) and [GitHub’s Pages publishing guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
